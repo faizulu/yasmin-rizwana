@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="450" viewBox="0 0 640 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffaf7"/>
+      <stop offset="100%" stop-color="#efd5dc"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="450" fill="url(#bg)"/>
+  <rect x="22" y="22" width="596" height="406" fill="none" stroke="#8c3d55" stroke-width="3"/>
+  <rect x="34" y="34" width="572" height="382" fill="none" stroke="#c49a78" stroke-width="1.5"/>
+  <text x="320" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#7a4e34" letter-spacing="3">PROFESSIONAL DIPLOMA</text>
+  <text x="320" y="160" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-style="italic" fill="#2a1018">Bridal Makeup Artistry</text>
+  <text x="320" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#5a3040">Presented to Yasmin Rizwana</text>
+  <text x="320" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#6a4550">Soft Glam · HD Bridal · Party Makeup</text>
+  <text x="320" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#8c3d55">Glow Studio Institute · 2020</text>
+  <circle cx="320" cy="355" r="26" fill="none" stroke="#8c3d55" stroke-width="2"/>
+  <text x="320" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#8c3d55">SEAL</text>
+</svg>

@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF7F3" />
+  <meta name="description" content="Yasmin Rizwana is a bridal mehndi and makeup artist with 6 years of experience. She travels worldwide for brides from Malaysia, Singapore, and beyond." />
+  <title>Yasmin Rizwana | Bridal Mehndi & Makeup Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Great+Vibes&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="logo.png" type="image/png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="floral-fixed" aria-hidden="true"></div>
+  <div class="petal-field" aria-hidden="true">
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+    <span class="petal"></span>
+  </div>
+
+  <header class="site-header glass-nav">
+    <div class="header-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="logo.png" alt="" width="44" height="44" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-peacock" aria-hidden="true"></span>
+          <span class="brand-name">Yasmin Rizwana</span>
+          <span class="brand-tag">Bridal Mehndi & Makeup</span>
+        </span>
+      </a>
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Open menu"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav class="top-nav" id="primary-nav" aria-label="Primary">
+        <a href="#gallery">Work</a>
+        <a href="#makeup-looks">Makeup</a>
+        <a href="#travel">Travel</a>
+        <a href="#services">Services</a>
+        <a href="#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+        <a class="nav-book" href="#contact">Book</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="page-main">
+    <section class="hero glass-panel" aria-labelledby="hero-heading">
+      <span class="corner-ornament corner-ornament--tl" aria-hidden="true"></span>
+      <span class="corner-ornament corner-ornament--br" aria-hidden="true"></span>
+      <p class="eyebrow">Bridal artist · Chennai &amp; worldwide</p>
+      <h1 class="headline" id="hero-heading">
+        <span class="headline-line anim-words" data-anim-words="Beautiful hands. Soft glam. Unforgettable days."></span>
+        <span class="headline-name-wrap">
+          <span class="name-peacock" aria-hidden="true"></span>
+          <span class="headline-accent anim-letters" data-anim-letters="Yasmin Rizwana"></span>
+        </span>
+      </h1>
+      <p class="lede">
+        Yasmin offers bridal mehndi &amp; makeup with clear dates, calm artistry, and travel support —
+        for Chennai ceremonies and destination weddings in Malaysia &amp; Singapore.
+      </p>
+      <div class="quick-actions">
+        <a class="btn btn-primary" href="#contact">
+          <span>Check availability</span>
+        </a>
+        <a class="btn btn-ghost" href="#gallery">View her work</a>
+      </div>
+      <div class="hero-divider" aria-hidden="true"><span></span></div>
+      <ul class="hero-trust" aria-label="Why brides book Yasmin">
+        <li>She confirms dates on WhatsApp</li>
+        <li>Home &amp; hotel service available</li>
+        <li>Travel bookings welcome</li>
+      </ul>
+    </section>
+
+    <section class="mehndi-gallery glass-panel" id="gallery" aria-labelledby="gallery-heading">
+      <div class="section-head">
+        <p class="eyebrow">Her artistry</p>
+        <h2 class="section-title" id="gallery-heading">Mehndi designs brides love</h2>
+        <p class="form-hint">Browse Yasmin&rsquo;s real bridal work, then reserve a date with her below.</p>
+      </div>
+
+      <div class="gallery-viewport" id="gallery-viewport" tabindex="0" aria-label="Mehndi gallery. Swipe to browse.">
+        <div class="gallery-stage" id="gallery-stage"></div>
+      </div>
+    </section>
+
+    <section class="makeup-looks glass-panel" id="makeup-looks" aria-labelledby="makeup-heading">
+      <div class="section-head">
+        <p class="eyebrow">Bridal glow</p>
+        <h2 class="section-title" id="makeup-heading">South Indian bridal makeup</h2>
+        <p class="form-hint">Swipe Yasmin&rsquo;s bridal makeup looks — soft glam made for celebrations.</p>
+      </div>
+
+      <div class="gallery-viewport" id="makeup-viewport" tabindex="0" aria-label="Makeup gallery. Swipe to browse.">
+        <div class="gallery-stage" id="makeup-stage"></div>
+      </div>
+    </section>
+
+    <section class="travel-destinations glass-panel" id="travel" aria-labelledby="travel-heading">
+      <div class="section-head">
+        <p class="eyebrow">She travels to you</p>
+        <h2 class="section-title" id="travel-heading">Malaysia · Singapore · beyond</h2>
+      </div>
+
+      <p class="travel-simple-copy">
+        Yasmin travels for booked brides across
+        <strong>Malaysia</strong> and <strong>Singapore</strong>,
+        and worldwide on request — home, hotel, or venue service with clear date confirmation on WhatsApp.
+      </p>
+
+      <ul class="travel-thumbs" aria-label="Destination highlights">
+        <li>
+          <img src="gallery/travel/my-petronas.jpg" alt="" width="120" height="90" loading="lazy" />
+          <span>Malaysia</span>
+        </li>
+        <li>
+          <img src="gallery/travel/sg-1.jpg" alt="" width="120" height="90" loading="lazy" />
+          <span>Singapore</span>
+        </li>
+        <li>
+          <img src="gallery/travel/dest-1.jpg" alt="" width="120" height="90" loading="lazy" />
+          <span>Worldwide</span>
+        </li>
+      </ul>
+
+      <a class="btn btn-ghost travel-simple-cta" href="#contact">Ask about travel booking</a>
+    </section>
+
+    <section class="services glass-panel" id="services" aria-labelledby="services-heading">
+      <div class="section-head">
+        <p class="eyebrow">Chosen for her</p>
+        <h2 class="section-title" id="services-heading">What Yasmin offers</h2>
+        <p class="form-hint">Pick the look that feels right — the enquiry form will already know which service she means.</p>
+      </div>
+
+      <div class="service-grid" id="service-grid" role="list">
+        <button type="button" class="service-card is-selected" role="listitem" data-service="bridal-mehndi">
+          <span class="service-media" aria-hidden="true">
+            <img src="services/mehndi.jpg" alt="" width="640" height="420" loading="lazy" />
+          </span>
+          <span class="service-copy">
+            <span class="service-kicker">Mehndi</span>
+            <span class="service-name">Bridal Mehndi</span>
+            <span class="service-desc">Full hands &amp; feet, traditional or Arabic.</span>
+          </span>
+        </button>
+        <button type="button" class="service-card" role="listitem" data-service="bridal-makeup">
+          <span class="service-media" aria-hidden="true">
+            <img src="services/makeup.jpg" alt="" width="640" height="420" loading="lazy" />
+          </span>
+          <span class="service-copy">
+            <span class="service-kicker">Makeup</span>
+            <span class="service-name">Soft Glam Makeup</span>
+            <span class="service-desc">HD bridal glow that lasts through the day.</span>
+          </span>
+        </button>
+        <button type="button" class="service-card" role="listitem" data-service="mehndi-makeup">
+          <span class="service-media" aria-hidden="true">
+            <img src="services/combo.jpg" alt="" width="640" height="420" loading="lazy" />
+          </span>
+          <span class="service-copy">
+            <span class="service-kicker">Popular</span>
+            <span class="service-name">Mehndi + Makeup</span>
+            <span class="service-desc">Complete bridal package with one artist.</span>
+          </span>
+        </button>
+        <button type="button" class="service-card" role="listitem" data-service="travel-booking">
+          <span class="service-media" aria-hidden="true">
+            <img src="services/travel.jpg" alt="" width="640" height="420" loading="lazy" />
+          </span>
+          <span class="service-copy">
+            <span class="service-kicker">Travel</span>
+            <span class="service-name">Destination Booking</span>
+            <span class="service-desc">Malaysia, Singapore &amp; worldwide travel.</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="process glass-panel" id="process" aria-labelledby="process-heading">
+      <div class="section-head">
+        <p class="eyebrow">A calm booking</p>
+        <h2 class="section-title" id="process-heading">How booking with Yasmin works</h2>
+        <p class="form-hint">Simple steps from first enquiry to the wedding day.</p>
+      </div>
+
+      <ol class="process-steps">
+        <li>
+          <span class="process-num">1</span>
+          <div>
+            <h3>Share the date</h3>
+            <p>Send the wedding or mehndi date, city, and the look preferred.</p>
+          </div>
+        </li>
+        <li>
+          <span class="process-num">2</span>
+          <div>
+            <h3>Confirm on WhatsApp</h3>
+            <p>Yasmin checks her calendar and confirms timing, travel, and package.</p>
+          </div>
+        </li>
+        <li>
+          <span class="process-num">3</span>
+          <div>
+            <h3>Relax on the day</h3>
+            <p>She arrives for home or hotel service — hygienic application, patient design, soft glam finish.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="bridal-morning glass-panel" id="bridal-morning" aria-labelledby="morning-heading">
+      <div class="section-head">
+        <p class="eyebrow">Her bridal morning</p>
+        <h2 class="section-title" id="morning-heading">A soft timeline for the big day</h2>
+        <p class="form-hint">How Yasmin shapes a calm, beautiful morning — so the bride can simply enjoy it.</p>
+      </div>
+
+      <ol class="morning-timeline">
+        <li>
+          <span class="morning-hour">Arrival</span>
+          <h3>Settle &amp; prepare</h3>
+          <p>Quiet setup, tools ready, skin prepped with a gentle touch.</p>
+        </li>
+        <li>
+          <span class="morning-hour">Mehndi</span>
+          <h3>Intricate design</h3>
+          <p>Patient vines and bridal motifs drawn by hand, stain timed carefully.</p>
+        </li>
+        <li>
+          <span class="morning-hour">Makeup</span>
+          <h3>Soft bridal glow</h3>
+          <p>Luminous skin, defined eyes, lasting finish for photos and rituals.</p>
+        </li>
+        <li>
+          <span class="morning-hour">Reveal</span>
+          <h3>Ready for her day</h3>
+          <p>Final touches, mirror moment, and a bride who feels completely herself.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="story glass-panel" id="about" aria-labelledby="story-heading">
+      <div class="section-head">
+        <p class="eyebrow">Her story</p>
+        <h2 class="section-title" id="story-heading">Why brides choose Yasmin</h2>
+      </div>
+
+      <div class="years-banner" aria-label="Six years of experience">
+        <span class="years-number" id="years-count" data-count="6">0</span>
+        <span class="years-label">years of mehndi &amp; makeup</span>
+      </div>
+
+      <div class="story-copy">
+        <p class="story-lead">
+          With <strong class="ink-word">6 years</strong> of dedicated practice in
+          <em class="float-word">bridal mehndi</em> and
+          <em class="float-word float-word--delay">soft glam makeup</em>,
+          Yasmin Rizwana turns every celebration into a calm, beautiful ritual.
+        </p>
+        <p class="story-body">
+          She specialises in intricate Arabic vines, Indo-Arabic bridal sets,
+          and luminous makeup that photographs softly under wedding lights.
+          From intimate home mehndi nights to full bridal mornings, every design
+          is drawn by hand — patient, precise, and made for each bride.
+        </p>
+        <p class="story-body">
+          Yasmin <strong class="travel-word">travels worldwide</strong> for
+          booked brides. Her clientele includes families across South India and
+          international brides from
+          <a class="place-chip" href="#travel">Malaysia</a>
+          and
+          <a class="place-chip" href="#travel">Singapore</a>,
+          who trust her for natural stain, hygienic application, and a gentle
+          on-site experience.
+        </p>
+      </div>
+
+      <ul class="trust-row" aria-label="Highlights">
+        <li><span class="trust-value">6+</span><span class="trust-label">Years artistry</span></li>
+        <li><span class="trust-value">4+</span><span class="trust-label">Certificates</span></li>
+        <li><span class="trust-value">Worldwide</span><span class="trust-label">Travel bookings</span></li>
+      </ul>
+    </section>
+
+    <section class="certificates glass-panel" id="certificates" aria-labelledby="certs-heading">
+      <div class="section-head">
+        <p class="eyebrow">Her training</p>
+        <h2 class="section-title form-title" id="certs-heading">Trained &amp; certified</h2>
+        <p class="form-hint">Yasmin&rsquo;s professional certificates and training credentials.</p>
+      </div>
+
+      <div class="cert-carousel">
+        <button type="button" class="cert-nav cert-prev" aria-label="Previous certificate">‹</button>
+        <div class="cert-track" id="cert-track" tabindex="0" aria-label="Certificate gallery">
+          <article class="cert-slide">
+            <div class="cert-card cert-a" role="img" aria-label="Face of MUA 2024 award for Yasmin Rizwana">
+              <p class="cert-kicker">Award</p>
+              <h3>Face of MUA 2024</h3>
+              <p class="cert-name">Yasmin Rizwana</p>
+              <p class="cert-detail">Makeup Artist · Fashionable Tulip</p>
+              <p class="cert-meta">Dutch Golden Age · 30 Nov 2024 · Pondicherry</p>
+              <span class="cert-seal">YR</span>
+            </div>
+            <p class="cert-caption">Face of MUA 2024 · Pondicherry</p>
+          </article>
+          <article class="cert-slide">
+            <div class="cert-card cert-b" role="img" aria-label="Nazla Makeover master class certificate">
+              <p class="cert-kicker">Certificate of Completion</p>
+              <h3>Basic to Advanced Makeup</h3>
+              <p class="cert-name">B. Yasmin Rizwana</p>
+              <p class="cert-detail">Makeup · Hairstyles · Saree draping · 11-day master class</p>
+              <p class="cert-meta">Nazla Makeover · May 2023 · Karaikal</p>
+              <span class="cert-seal">YR</span>
+            </div>
+            <p class="cert-caption">Nazla Makeover Master Class · 2023</p>
+          </article>
+          <article class="cert-slide">
+            <div class="cert-card cert-c" role="img" aria-label="Mehendi and Makeup Fest 2026 makeup participation certificate">
+              <p class="cert-kicker">Certificate of Participation</p>
+              <h3>For Makeup</h3>
+              <p class="cert-name">Yasmin Rizwana</p>
+              <p class="cert-detail">Mehendi &amp; Makeup Fest 2026 · Women&rsquo;s Day Celebration</p>
+              <p class="cert-meta">Amala Makeover Artistry · 11 Mar 2026 · Karaikal</p>
+              <span class="cert-seal">YR</span>
+            </div>
+            <p class="cert-caption">Makeup Fest Participation · 2026</p>
+          </article>
+          <article class="cert-slide">
+            <div class="cert-card cert-d" role="img" aria-label="Mehendi and Makeup Fest 2026 mehndi participation certificate">
+              <p class="cert-kicker">Certificate of Participation</p>
+              <h3>For Mehandi</h3>
+              <p class="cert-name">Yasmin Rizwana</p>
+              <p class="cert-detail">Mehendi &amp; Makeup Fest 2026 · SLM Mahal, Karaikal</p>
+              <p class="cert-meta">Amala Makeover Artistry · 11 Mar 2026</p>
+              <span class="cert-seal">YR</span>
+            </div>
+            <p class="cert-caption">Mehandi Fest Participation · 2026</p>
+          </article>
+        </div>
+        <button type="button" class="cert-nav cert-next" aria-label="Next certificate">›</button>
+      </div>
+      <div class="cert-dots" id="cert-dots" aria-label="Certificate slides"></div>
+    </section>
+
+    <section class="testimonials glass-panel" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="section-head">
+        <p class="eyebrow">Bride love notes</p>
+        <h2 class="section-title" id="testimonials-heading">What brides say</h2>
+        <p class="form-hint">Short notes from families who booked Yasmin for mehndi and makeup.</p>
+      </div>
+
+      <ul class="testimonial-list">
+        <li class="testimonial-card">
+          <p class="testimonial-quote">
+            Yasmin’s bridal mehndi was so neat and dark. She was calm the whole morning and finished right on time.
+          </p>
+          <p class="testimonial-meta"><span class="testimonial-name">Ayesha R.</span> · Chennai</p>
+        </li>
+        <li class="testimonial-card">
+          <p class="testimonial-quote">
+            Soft glam that lasted through every photo. She travelled for our wedding and made everything feel easy.
+          </p>
+          <p class="testimonial-meta"><span class="testimonial-name">Nur Aisyah</span> · Kuala Lumpur</p>
+        </li>
+        <li class="testimonial-card">
+          <p class="testimonial-quote">
+            Beautiful Arabic vines for the mehndi night, then soft bridal makeup the next day. One artist for both was perfect.
+          </p>
+          <p class="testimonial-meta"><span class="testimonial-name">Siti Rahimah</span> · Singapore</p>
+        </li>
+        <li class="testimonial-card">
+          <p class="testimonial-quote">
+            Patient, hygienic, and so gentle with guests. Our whole family still talks about the stain and the finish.
+          </p>
+          <p class="testimonial-meta"><span class="testimonial-name">Fathima S.</span> · Karaikal</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="faq glass-panel" id="faq" aria-labelledby="faq-heading">
+      <div class="section-head">
+        <p class="eyebrow">Gentle answers</p>
+        <h2 class="section-title" id="faq-heading">Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>How early should brides book Yasmin?</summary>
+          <p>For weekend bridal dates, brides are encouraged to book 4–8 weeks ahead. Destination travel usually needs more notice.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does Yasmin come home or to the hotel?</summary>
+          <p>Yes. She offers doorstep service in Chennai, and hotel / venue bookings are welcome for bridal mornings.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does Yasmin travel to Malaysia or Singapore?</summary>
+          <p>Yes — she already works with brides there. Share the city and date in the form and she will confirm travel.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What happens after the form is submitted?</summary>
+          <p>The enquiry opens on WhatsApp so Yasmin can confirm availability quickly and continue the conversation.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="offers glass-panel" id="offers" aria-labelledby="offers-heading">
+      <div class="section-head">
+        <p class="eyebrow">Little luxuries</p>
+        <h2 class="section-title" id="offers-heading">Current offers</h2>
+        <p class="form-hint">
+          Yasmin posts short offers on Instagram Stories.
+          Active deals are listed here so brides can reach them anytime.
+        </p>
+      </div>
+
+      <div class="offers-list" id="offers-list"></div>
+
+      <div class="offers-actions">
+        <a class="btn btn-primary" id="offers-ig" href="https://www.instagram.com/yas_makeover_henna/" target="_blank" rel="noopener">
+          <span>View offers on Instagram</span>
+        </a>
+        <a class="btn btn-ghost" id="offers-wa" href="https://wa.me/91950036205" target="_blank" rel="noopener">
+          Ask about today’s offer
+        </a>
+      </div>
+      <p class="offers-note" id="offers-note">
+        Tip for Yasmin: save each Story offer to an Instagram Highlight named “Offers”, then paste that highlight link in the site settings.
+      </p>
+    </section>
+
+    <section class="contact glass-panel" id="contact">
+      <div class="section-head">
+        <p class="eyebrow">Begin her day</p>
+        <h2 class="section-title">Reserve a bridal date</h2>
+        <p class="lede">
+          Share the date, city, and service. Yasmin confirms on WhatsApp —
+          the fastest way to lock bridal slots.
+        </p>
+      </div>
+
+      <ul class="contact-cards contact-cards--compact" aria-label="Booking details">
+        <li class="contact-card">
+          <span class="card-label">WhatsApp</span>
+          <a href="https://wa.me/91950036205" target="_blank" rel="noopener">+91 95003 6205</a>
+          <span class="card-note">Best for quick confirmation</span>
+        </li>
+        <li class="contact-card">
+          <span class="card-label">Based in</span>
+          <p>T. Nagar, Chennai<br />Home &amp; hotel service</p>
+          <span class="card-note">Travel worldwide on request</span>
+        </li>
+        <li class="contact-card">
+          <span class="card-label">Hours</span>
+          <p>Mon–Sat · 10:00 AM – 8:00 PM<br />Sun · By appointment</p>
+          <span class="card-note">Weekend slots fill early</span>
+        </li>
+      </ul>
+
+      <form class="booking-form" id="booking-form" novalidate>
+        <h3 class="form-title">Booking enquiry</h3>
+        <p class="form-hint">Required fields help Yasmin check her calendar correctly. Marked with <span class="req-mark" aria-hidden="true">*</span>.</p>
+
+        <label class="field">
+          <span>Full name <abbr class="req-mark" title="required">*</abbr></span>
+          <input
+            type="text"
+            name="name"
+            autocomplete="name"
+            required
+            aria-required="true"
+            minlength="2"
+            placeholder="Ayesha Rahman"
+          />
+          <span class="field-error" data-error-for="name" hidden>Full name is required.</span>
+        </label>
+
+        <label class="field">
+          <span>Phone / WhatsApp <abbr class="req-mark" title="required">*</abbr></span>
+          <input
+            type="tel"
+            name="phone"
+            autocomplete="tel"
+            required
+            aria-required="true"
+            inputmode="tel"
+            minlength="10"
+            placeholder="+91 9XXXX XXXXX"
+          />
+          <span class="field-error" data-error-for="phone" hidden>A valid phone / WhatsApp number is required.</span>
+        </label>
+
+        <div class="field-row">
+          <label class="field">
+            <span>Event date <abbr class="req-mark" title="required">*</abbr></span>
+            <input type="date" name="eventDate" required aria-required="true" />
+            <span class="field-error" data-error-for="eventDate" hidden>Event date is required.</span>
+          </label>
+          <label class="field">
+            <span>City / venue <abbr class="req-mark" title="required">*</abbr></span>
+            <input
+              type="text"
+              name="city"
+              required
+              aria-required="true"
+              minlength="2"
+              placeholder="Chennai / Hotel name"
+            />
+            <span class="field-error" data-error-for="city" hidden>City or venue is required.</span>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Service <abbr class="req-mark" title="required">*</abbr></span>
+          <select name="service" id="service-select" required aria-required="true">
+            <option value="" disabled>Select a service</option>
+            <option value="bridal-mehndi" selected>Bridal Mehndi (full hands &amp; feet)</option>
+            <option value="arabic-mehndi">Arabic / Indo-Arabic Mehndi</option>
+            <option value="guest-mehndi">Guest Mehndi party</option>
+            <option value="bridal-makeup">Bridal Makeup / Soft Glam</option>
+            <option value="mehndi-makeup">Mehndi + Makeup package</option>
+            <option value="travel-booking">Destination / travel booking</option>
+          </select>
+          <span class="field-error" data-error-for="service" hidden>A service selection is required.</span>
+        </label>
+
+        <label class="field">
+          <span>Notes <span class="optional-mark">(optional)</span></span>
+          <textarea name="message" rows="3" placeholder="Design style, guest count, trial makeup..."></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-primary btn-block"><span>Send enquiry on WhatsApp</span></button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="instagram-section glass-panel ig-secondary" id="instagram" aria-labelledby="instagram-heading">
+      <div class="section-head">
+        <p class="eyebrow">Daily inspiration</p>
+        <h2 class="section-title" id="instagram-heading">Yasmin on Instagram</h2>
+        <p class="form-hint">Her reels and daily bridal work live on social — bookings are confirmed here.</p>
+      </div>
+
+      <div class="ig-profile">
+        <div class="ig-avatar" aria-hidden="true">
+          <img src="logo.png" alt="" width="48" height="48" />
+        </div>
+        <div class="ig-profile-text">
+          <p class="ig-handle" id="ig-handle">@yas_makeover_henna</p>
+          <p class="ig-note">Follow Yasmin for process videos &amp; latest bridal looks</p>
+        </div>
+        <a class="btn btn-ghost ig-follow" id="ig-follow" href="https://www.instagram.com/yas_makeover_henna/" target="_blank" rel="noopener">
+          <span>Open Instagram</span>
+        </a>
+      </div>
+
+      <div class="ig-reel-row" id="ig-reel-row" aria-label="Instagram highlights"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Yasmin Rizwana · Bridal Mehndi &amp; Makeup</p>
+    <a class="footer-ig" id="footer-ig" href="https://www.instagram.com/yas_makeover_henna/" target="_blank" rel="noopener">@yas_makeover_henna</a>
+  </footer>
+
+  <nav class="sticky-bar glass-dock" aria-label="Quick booking">
+    <a class="sticky-book" href="#contact"><span>Book her date</span></a>
+    <a class="sticky-shop" href="shop.html">Shop</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Yasmin Rizwana logo">
+  <defs>
+    <linearGradient id="yrLeaf" x1="18" y1="12" x2="78" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2D6B58"/>
+      <stop offset="1" stop-color="#16382F"/>
+    </linearGradient>
+    <linearGradient id="yrGold" x1="20" y1="16" x2="76" y2="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4B483"/>
+      <stop offset="1" stop-color="#B8956C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft seal -->
+  <circle cx="48" cy="48" r="45" fill="url(#yrLeaf)"/>
+  <circle cx="48" cy="48" r="40.5" fill="none" stroke="url(#yrGold)" stroke-width="1.6" opacity="0.95"/>
+  <circle cx="48" cy="48" r="36.5" fill="none" stroke="#F7FAF8" stroke-width="0.7" opacity="0.35"/>
+
+  <!-- Jasmine bloom (top) -->
+  <g fill="#F7FAF8" opacity="0.95">
+    <ellipse cx="48" cy="22.5" rx="3.2" ry="7.2"/>
+    <ellipse cx="48" cy="22.5" rx="3.2" ry="7.2" transform="rotate(72 48 22.5)"/>
+    <ellipse cx="48" cy="22.5" rx="3.2" ry="7.2" transform="rotate(144 48 22.5)"/>
+    <ellipse cx="48" cy="22.5" rx="3.2" ry="7.2" transform="rotate(216 48 22.5)"/>
+    <ellipse cx="48" cy="22.5" rx="3.2" ry="7.2" transform="rotate(288 48 22.5)"/>
+    <circle cx="48" cy="22.5" r="2.2" fill="#B8956C"/>
+  </g>
+
+  <!-- Mehndi vine arcs -->
+  <g fill="none" stroke="#D4B483" stroke-width="1.35" stroke-linecap="round" opacity="0.9">
+    <path d="M18 52c8-10 16-12 24-6"/>
+    <path d="M78 52c-8-10-16-12-24-6"/>
+    <path d="M24 64c7-3 12 1 16 6"/>
+    <path d="M72 64c-7-3-12 1-16 6"/>
+  </g>
+  <g fill="#D4B483" opacity="0.9">
+    <circle cx="28" cy="44" r="1.35"/>
+    <circle cx="68" cy="44" r="1.35"/>
+    <circle cx="34" cy="68" r="1.2"/>
+    <circle cx="62" cy="68" r="1.2"/>
+  </g>
+
+  <!-- Paisley drops -->
+  <path fill="#F7FAF8" opacity="0.55" d="M22 56c4-1 7 3 7 7 0 3-2 5-4 5-3 0-5-3-5-6 0-2 1-4 2-6z"/>
+  <path fill="#F7FAF8" opacity="0.55" d="M74 56c-4-1-7 3-7 7 0 3 2 5 4 5 3 0 5-3 5-6 0-2-1-4-2-6z"/>
+
+  <!-- Monogram YR -->
+  <text x="48" y="58" text-anchor="middle" fill="#F7FAF8" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-style="italic" font-weight="700">YR</text>
+</svg>
